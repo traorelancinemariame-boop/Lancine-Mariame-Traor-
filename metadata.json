@@ -1,0 +1,6 @@
+{
+  "name": "CléDirect",
+  "description": "Application mobile de mise en relation directe entre bailleurs et clients : annonces immobilières, favoris, demandes de visite et messagerie en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

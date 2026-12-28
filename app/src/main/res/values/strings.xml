@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">CléDirect</string>
+    <string name="brand_tagline">Entre bailleurs et locataires, sans intermédiaire</string>
+
+    <!-- Navigation -->
+    <string name="nav_explore">Explorer</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_appointments">Visites</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Mode & Notice -->
+    <string name="role_client">Client</string>
+    <string name="role_landlord">Bailleur</string>
+    <string name="local_mode_banner_title">Mode local actif</string>
+    <string name="local_mode_banner_desc">Vos messages, photos, rendez-vous et avis sont enregistrés sur cet appareil. La synchronisation multi-appareils nécessite Firebase.</string>
+
+    <!-- Explorer -->
+    <string name="search_placeholder">Ville, quartier ou type de bien…</string>
+    <string name="filter_all">Tous</string>
+    <string name="filter_apartment">Appartement</string>
+    <string name="filter_villa">Villa</string>
+    <string name="filter_studio">Studio</string>
+    <string name="filter_duplex">Duplex</string>
+    <string name="filter_favorites">Favoris</string>
+    <string name="new_listing">Publier un bien</string>
+    <string name="verified_owner">Bailleur vérifié</string>
+    <string name="verified_client">Client vérifié</string>
+    <string name="per_month">/ mois</string>
+    <string name="contact_landlord">Contacter le bailleur</string>
+    <string name="schedule_visit">Planifier une visite</string>
+    <string name="empty_listings_title">Aucun bien trouvé</string>
+    <string name="empty_listings_subtitle">Essayez un autre filtre ou publiez une nouvelle annonce.</string>
+
+    <!-- Messaging -->
+    <string name="messages_title">Messagerie</string>
+    <string name="messages_subtitle">Échangez en direct, partagez des photos et fixez vos visites</string>
+    <string name="message_input_hint">Écrire un message…</string>
+    <string name="action_send_photo">Envoyer une photo</string>
+    <string name="action_schedule_visit">Planifier un rendez-vous</string>
+    <string name="action_send">Envoyer</string>
+    <string name="empty_messages_title">Aucune conversation</string>
+    <string name="empty_messages_subtitle">Contactez un bailleur depuis une annonce pour démarrer un échange direct.</string>
+
+    <!-- Appointments -->
+    <string name="appointments_title">Rendez-vous &amp; Visites</string>
+    <string name="appointments_subtitle">Suivez vos demandes et notez vos transactions terminées</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_confirmed">Confirmé</string>
+    <string name="status_declined">Refusé</string>
+    <string name="status_completed">Terminé</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_decline">Refuser</string>
+    <string name="action_complete_transaction">Clôturer la transaction</string>
+    <string name="action_leave_review">Laisser un avis</string>
+    <string name="review_submitted">Avis publié</string>
+    <string name="empty_appointments_title">Aucun rendez-vous prévu</string>
+    <string name="empty_appointments_subtitle">Proposez un créneau directement depuis la messagerie avec un bailleur.</string>
+
+    <!-- Profile & Verification -->
+    <string name="profile_title">Mon profil</string>
+    <string name="verification_title">Vérification d’identité</string>
+    <string name="verification_status_unverified">Non vérifié</string>
+    <string name="verification_status_pending">En cours d’examen</string>
+    <string name="verification_status_verified">Identité vérifiée</string>
+    <string name="verification_cta">Vérifier mon identité</string>
+    <string name="verification_upload_doc">Ajouter la photo du justificatif</string>
+    <string name="verification_submit">Soumettre la demande</string>
+    <string name="verification_mark_verified">Valider la vérification (démo locale)</string>
+    <string name="reviews_title">Notation &amp; Avis</string>
+    <string name="no_reviews_yet">Aucun avis pour le moment.</string>
+    <string name="review_sheet_title">Évaluer la transaction</string>
+    <string name="review_comment_hint">Partagez votre expérience (ponctualité, conformité du bien, échanges)…</string>
+    <string name="publish_review">Publier l’avis</string>
+
+    <!-- Listing Creation -->
+    <string name="create_listing_title">Nouvelle annonce</string>
+    <string name="publish_listing">Publier l’annonce</string>
+    <string name="pick_photo">Choisir une photo</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Retour</string>
+    <string name="cd_favorite">Ajouter aux favoris</string>
+    <string name="cd_close">Fermer</string>
+    <string name="cd_verified_badge">Identité vérifiée</string>
+    <string name="cd_photo_attachment">Photo partagée dans la conversation</string>
+    <string name="cd_property_image">Photo du bien immobilier</string>
+</resources>
